@@ -1,0 +1,2 @@
+# This project targets SQL Server for MonsterASP.NET/RunASP.NET hosting.
+# Do not deploy this file to Render without changing the EF Core provider to PostgreSQL.
